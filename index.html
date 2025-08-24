@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Deadline Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Assignment Deadline Tracker</h1>
+            <p class="subtitle">Never miss another deadline across all your learning platforms</p>
+        </header>
+
+        <!-- Stats Overview -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" id="total-count">0</div>
+                <div class="stat-label">Total</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number completed" id="completed-count">0</div>
+                <div class="stat-label">Completed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number urgent" id="urgent-count">0</div>
+                <div class="stat-label">Due Today</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number overdue" id="overdue-count">0</div>
+                <div class="stat-label">Overdue</div>
+            </div>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All (<span id="all-count">0</span>)</button>
+            <button class="filter-btn" data-filter="pending">Pending (<span id="pending-count">0</span>)</button>
+            <button class="filter-btn" data-filter="completed">Completed (<span id="completed-filter-count">0</span>)</button>
+        </div>
+
+        <!-- Assignments List -->
+        <div id="assignments-container" class="assignments-container">
+            <!-- Assignments will be dynamically inserted here -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state hidden">
+            <div class="empty-icon">✓</div>
+            <h3 class="empty-title">All caught up!</h3>
+            <p class="empty-description">You have no pending assignments. Great work!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
